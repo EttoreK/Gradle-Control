@@ -58,7 +58,7 @@ toolchain = { module = "org.gradle.toolchains.foojay-resolver-convention:org.gra
 [plugins] # declaração dos plugins
 dalvikApp = { id = "com.android.application", version.ref = "androidGradlePlugin" }
 dalvikBib = { id = "com.android.library", version.ref = "androidGradlePlugin" }
-buildLogicCppBibApp = { id = "build-logic.cpp-bib-app" }
+buildLogicCppBib = { id = "build-logic.cpp-bib" }
 buildLogicCppBibActions = { id = "build-logic.cpp-bib-actions" }
 buildLogicCppElfwinActions = { id = "build-logic.cpp-elfwin-actions" }
 buildLogicCppElfwinApp = { id = "build-logic.cpp-elfwin-app" }
@@ -67,7 +67,7 @@ buildLogicCppWebApp = { id = "build-logic.cpp-web-app" }
 buildLogicCppWebActions = { id = "build-logic.cpp-web-actions" }
 buildLogicJavaDalvikActions = { id = "build-logic.java-dalvik-actions" }
 buildLogicJavaDalvikApp = { id = "build-logic.java-dalvik-app" }
-buildLogicJavaBibActions = { id = "build-logic.java-bib-actions" }
+buildLogicJavaBib = { id = "build-logic.java-bib" }
 buildLogicJavaAbstrato = { id = "build-logic.java-abstrato" }
 buildLogicJavaWebActions = { id = "build-logic.java-web-actions" }
 buildLogicJavaWebApp = { id = "build-logic.java-web-app" }
